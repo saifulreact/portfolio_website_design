@@ -1,0 +1,596 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* ====================== commn css part start =============== */
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    vertical-align: middle;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+
+.container {
+    width: 1320px;
+    margin: 0 auto;
+}
+
+:root {
+    --font-roboto: "Roboto", sans-serif;
+}
+
+/* ====================== commn css part end =============== */
+/* ====================== navbar css part start =============== */
+.navbar_row {
+    margin: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo_col {
+    width: 186px;
+    height: 40px;
+}
+
+.menu_col ul {
+    display: flex;
+    gap: 42px;
+}
+
+.menu_col ul li a {
+    font-size: 21px;
+    color: #1C1E53;
+    font-weight: 400;
+    transition: all linear .3s;
+    font-family: var(--font-roboto);
+}
+
+.menu_col ul li a:hover {
+    color: #5E3BEE;
+
+}
+
+.btn a {
+    width: 170px;
+    height: 69px;
+    border: 2px solid #5E3BEE;
+    border-radius: 5.33px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ====================== navbar css part end =============== */
+/* ====================== banner css part start =============== */
+#banner_part_start {
+    padding: 234px 0;
+    background: #F5FCFF;
+    width: 100%;
+    height: 996px;
+    box-shadow: rgba(0, 0, 0, 0.35) 15px 0 0 0;
+    margin-bottom: 148px;
+
+}
+
+.banner_row {
+    display: flex;
+}
+
+.banner_text_col h5 {
+    font-size: 21.33px;
+    font-weight: 600;
+    font-family: var(--font-roboto);
+    color: #282938;
+}
+
+.banner_text_col h1 {
+    font-size: 74.67px;
+    color: #282938;
+    font-family: var(--font-roboto);
+    font-weight: bold;
+    width: 790px;
+    margin: 21px 0;
+}
+
+.banner_text_col h1 span {
+    color: #5E3BEE;
+}
+
+.banner_text_col p {
+    font-size: 24px;
+    font-weight: 400;
+    font-family: var(--font-roboto);
+    color: #1C1E53;
+    width: 621px;
+}
+
+.banner_btn a {
+    color: #FFFFFF;
+    border-radius: 5.33px;
+    padding: 18px 25px;
+    background: #5E3BEE;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    margin-top: 32px;
+}
+
+.banner_image_col {
+    width: 917px;
+
+}
+
+/* ====================== banner css part end =============== */
+/* ====================== skills css part start =============== */
+/* #skill_part_start{
+    width: 1920px;
+    height: 906px;
+    padding: 148px 0;
+} */
+.skill_row h6 {
+    color: #282938;
+    font-family: var(--font-roboto);
+    font-weight: 600;
+    font-size: 21.33px;
+}
+
+.skill_row h2 {
+    color: #282938;
+    font-weight: bold;
+    font-size: 64px;
+    font-family: var(--font-roboto);
+    margin-top: 21px;
+    margin-bottom: 106px;
+}
+
+.skill_single_card {
+    padding: 32px;
+    background: #F5FCFF;
+    border-radius: 10.67px;
+
+
+
+
+}
+
+.skill_card_part_start {
+    display: flex;
+    gap: 10px;
+    padding-bottom: 148px;
+}
+
+.icon_div {
+    padding: 13px;
+    background: #FFFFFF;
+    display: inline-block;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+}
+
+.icon_div img {
+    width: 53px;
+}
+
+.skil_tex_card h3 {
+    font-size: 32px;
+    color: #282938;
+    font-weight: 800;
+    font-family: var(--font-roboto);
+    margin-top: 32px;
+    margin-bottom: 21px;
+}
+
+.skill_single_card p {
+    font-size: 21.33px;
+    font-weight: 400;
+    font-family: var(--font-roboto);
+    color: #1C1E53;
+    width: 341px;
+}
+
+/* ====================== skills css part end =============== */
+/* ====================== about css part start =============== */
+
+#project_part_start {
+    padding: 149px 0;
+}
+
+.about_row {
+    display: flex;
+    justify-content: space-between;
+    gap: 114px;
+}
+
+.about_text_col h6 {
+    font-size: 21px;
+    font-family: var(--font-roboto);
+    font-weight: 600;
+    color: #282938;
+}
+
+.about_text_col h2 {
+    font-family: var(--font-roboto);
+    color: #282938;
+    font-weight: bold;
+}
+
+.about_text_col p {
+    font-size: 24px;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+    color: #1C1E53;
+    width: 821px;
+}
+
+.boytt {
+    margin-top: 20px;
+}
+
+.hmm {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    background: #E62872;
+    border-radius: 10px;
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+}
+
+.hmm img {
+    width: 32px;
+}
+
+.marbinake {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.hmm a {
+    font-size: 21px;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+    color: #FFFFFF;
+
+}
+
+.single_portfolio img {
+    width: 554px;
+}
+
+.bottom_port {
+    width: 525px;
+    height: 254px;
+    padding: 32px;
+}
+
+.bottom_port span img {
+    width: 24px;
+}
+
+.bottom_port h3 {
+    font-size: 32px;
+    font-family: var(--font-roboto);
+    font-weight: bold;
+    color: #282938;
+}
+
+.bottom_port p {
+    font-size: 21px;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+    color: #1C1E53;
+    width: 490px;
+    margin-top: 10px;
+    margin-bottom: 38px;
+}
+
+.bottom_port a {
+    font-size: 18px;
+    font-family: var(--font-roboto);
+    font-weight: 600;
+    color: #000000;
+}
+
+.portfolio_card_row {
+    display: flex;
+    gap: 10px;
+}
+
+/* ====================== about css part end =============== */
+/* ====================== textmonial css part start =============== */
+.textmonial_card_part_start {
+    display: flex;
+    gap: 10px;
+
+}
+
+.textmonial_row {
+    background: #F5FCFF;
+    padding: 149px 0;
+    width: 100%;
+    padding-left: 85px;
+}
+
+.textmonial_row h3 {
+    font-size: 21.33px;
+    font-family: var(--font-roboto);
+    font-weight: 600;
+    color: #000000;
+}
+
+.textmonial_row h2 {
+    color: #000000;
+    font-size: 64px;
+    font-family: var(--font-roboto);
+    font-weight: bold;
+    margin-top: 21px;
+    margin-bottom: 106px;
+}
+
+.icon ul {
+    display: flex;
+    gap: 5px;
+
+}
+
+.icon ul li a {
+    color: #006B6A;
+}
+
+.bottom_testmonial_text img {
+    width: 57px;
+}
+
+.bottom_testmonial_text {
+    display: flex;
+    gap: 21px;
+    align-items: center;
+}
+
+.bod {
+    font-size: 21px;
+    font-family: var(--font-roboto);
+    font-weight: 600;
+    color: #000000;
+}
+
+.cry {
+    font-size: 21px;
+    font-weight: 400;
+    font-family: var(--font-roboto);
+    color: #1C1E53;
+}
+
+.signal_textmonia {
+    padding: 48px;
+    border: 2px solid #006B6A;
+    display: inline-block;
+}
+
+.text_testmonial p {
+    width: 469px;
+    margin: 42px 0;
+}
+
+.text_testmonial .icon ul li {
+    color: #006B6A;
+}
+
+/* ====================== textmonial css part end =============== *
+/
+/* ====================== contact css part start =============== */
+/* #contact_apr_start{
+
+} */
+.contact_row {
+    margin: 0 auto;
+    padding: 149px 0;
+}
+
+.contact_row h6 {
+    font-size: 21px;
+    font-weight: 600;
+    font-family: var(--font-roboto);
+    color: #282938;
+}
+
+.contact_row h5 {
+    font-size: 64px;
+    font-family: var(--font-roboto);
+    font-weight: bold;
+    color: #000000;
+}
+
+.main_form {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 32px;
+}
+
+.select_one {
+    width: 1024px;
+    height: 64px;
+    border: 2px solid #5E3BEE;
+    border-radius: 8px;
+
+}
+
+.midddle_message {
+    width: 1024px;
+    height: 240px;
+    border: 2px solid #5E3BEE;
+    border-radius: 8px;
+}
+
+.ses {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.middle_input {
+    width: 100%;
+    height: 100%;
+    padding-left: 16px;
+    outline: none;
+}
+
+.selectinput {
+    width: 100%;
+    height: 100%;
+    outline: none;
+    padding-left: 16px;
+}
+
+.contact_row {
+    display: flex;
+    justify-content: center;
+}
+
+.contact_row p {
+    font-size: 24px;
+    color: #000000;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+    margin-bottom: 10px;
+
+}
+
+.singiel_line_of_form p {
+    font-size: 21px;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+    color: #000000;
+}
+
+.sing_form {
+    width: 496px;
+    height: 64px;
+    border: 2px solid #5E3BEE;
+    border-radius: 8px;
+}
+
+.subbtn a {
+    color: #FFFFFF;
+    font-size: 21px;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+    padding: 18px 51px;
+    background: #5E3BEE;
+    border-radius: 8px;
+    margin-top: 32px;
+
+}
+
+.full_single p {
+    font-size: 21px;
+    color: #000000;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+
+
+}
+
+.message_part p {
+    font-size: 21px;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+    color: #000000;
+    margin-top: 32px;
+    margin-bottom: 10px;
+}
+
+.ses {
+    margin-top: 32px;
+}
+
+.ses p {
+    color: #000000;
+    font-size: 18px;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+}
+
+/* ====================== contact css part end =============== */
+
+/* ============= footer part start =========== */
+#footer_aprt {
+    background: #F5FCFF;
+    padding: 107px 0;
+}
+
+/* ============= footer part end =========== */
+
+/* ======== end =============== */
+.end_menu ul {
+    display: flex;
+    gap: 32px;
+}
+
+.monir {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_mneu ul {
+    display: flex;
+    gap: 42px;
+}
+
+.social_ ul {
+    display: flex;
+    gap: 25px;
+}
+
+hr {
+    margin-top: 110px;
+    margin-bottom: 42px;
+}
+
+.footer_mneu ul li a {
+    color: #000000;
+    font-size: 21px;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+}
+
+.end_menu ul li a {
+    color: #000000;
+    font-size: 21px;
+    font-family: var(--font-roboto);
+    font-weight: 400;
+}
+
+/* ======== end =============== */
