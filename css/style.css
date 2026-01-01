@@ -419,9 +419,6 @@ p {
     font-family: var(--font-roboto);
     color: #282938;
 }
-.baten{
-    text-align: center;
-}
 
 .contact_row h5 {
     font-size: 64px;
@@ -431,12 +428,14 @@ p {
     margin-top: 21px;
     margin-bottom: 32px;
 }
+.baten{
+    text-align: center;
+}
 .contact_row p{
     color: #000000;
     font-size: 24px;
     font-weight: 400;
     font-family: var(--font-roboto);
-    margin-top: 64px;
 }
 
 .main_form {
